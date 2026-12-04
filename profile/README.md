@@ -1,1 +1,1 @@
-<img src="./assets/poster.png" alt="vume studio. vume is a studio that does research and publishes art, models and research. Work: research, art. Lab publishes research: soon. Studio publishes art and models: soon. Est. 2026." width="100%">
+<img src="https://raw.githubusercontent.com/vumestudio/.github/a4175abf170cce70148ac445aca6640577c7bda3/profile/assets/poster.png" alt="vume studio. vume is a studio that does research and publishes art, models and research. Work: research, art. Lab publishes research: soon. Studio publishes art and models: soon. Est. 2026." width="100%">
