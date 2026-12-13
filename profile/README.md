@@ -1,1 +1,6 @@
-<img src="https://raw.githubusercontent.com/vumestudio/.github/a29ec868c131de953fcb7b2da9a235aa95ce322a/profile/assets/poster.png" alt="vumestudio. vumestudio does research and publishes art, models and research. Work: research, art. Lab publishes research: soon. Studio publishes art and models: soon. Est. 2026." width="100%">
+<a href="https://vume.studio/">
+  <picture>
+    <source media="(max-width: 511px)" srcset="https://raw.githubusercontent.com/vumestudio/.github/82893f7c85288f518db8018427cf09cb751f5733/profile/assets/poster-mobile.png">
+    <img src="https://raw.githubusercontent.com/vumestudio/.github/82893f7c85288f518db8018427cf09cb751f5733/profile/assets/poster.png" width="100%" alt="Visit vumestudio. Research you can hold.">
+  </picture>
+</a>
